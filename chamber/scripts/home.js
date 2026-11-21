@@ -1,11 +1,7 @@
 const currentWeather = document.querySelector('#current-weather');
 const forecastContainer = document.querySelector('#forecast');
 const spotlightContainer = document.querySelector('#spotlight-container');
-
-// Get a free key at https://home.openweathermap.org/users/sign_up
-// then paste it between the quotes below.
 const apiKey = 'ae319551d33a1c811524f76d19861a06';
-
 const currentUrl = `https://api.openweathermap.org/data/2.5/weather?lat=-18.87&lon=47.55&units=metric&appid=${apiKey}`;
 const forecastUrl = `https://api.openweathermap.org/data/2.5/forecast?lat=-18.87&lon=47.55&units=metric&appid=${apiKey}`;
 
@@ -145,7 +141,7 @@ function displaySpotlights(members) {
   }
 }
 
-if (apiKey === 'YOUR_OPENWEATHERMAP_API_KEY') {
+if (apiKey === '') {
   currentWeather.innerHTML = '<p>Weather data is temporarily unavailable.</p>';
   forecastContainer.innerHTML = '<p>Forecast data is temporarily unavailable.</p>';
 } else {
