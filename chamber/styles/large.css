@@ -141,4 +141,26 @@
     .footer-right {
         text-align: right;
     }
+
+    nav a.current {
+        background-color: transparent;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero-content p {
+        font-size: 1.05rem;
+    }
+
+    .home-grid {
+        grid-template-columns: 1.5fr 1fr;
+    }
+
+    .spotlight-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }

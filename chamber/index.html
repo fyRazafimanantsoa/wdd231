@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tana Commerce is the chamber of commerce for Antananarivo, Madagascar. Find local businesses, upcoming events, weather, and member spotlights.">
+    <meta name="author" content="Fy Razafimanantsoa">
+    <meta property="og:title" content="Tana Commerce | Antananarivo Chamber of Commerce">
+    <meta property="og:description" content="Tana Commerce is the chamber of commerce for Antananarivo, Madagascar. Find local businesses, upcoming events, weather, and member spotlights.">
+    <meta property="og:image" content="https://fyrazafimanantsoa.github.io/wdd231/chamber/images/hero-antananarivo.jpg">
+    <meta property="og:url" content="https://fyrazafimanantsoa.github.io/wdd231/chamber/index.html">
+    <title>Tana Commerce | Antananarivo Chamber of Commerce</title>
+    <link rel="icon" href="images/tanacommerce.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/script.js" defer></script>
+    <script src="scripts/home.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/tana_commerce.png" alt="Tana Commerce Logo" width="40" height="40">
+            <span class="site-name">Tana Commerce</span>
+        </div>
+
+        <button id="nav-button" class="menu-icon" aria-label="Menu">☰</button>
+
+        <nav id="nav-bar">
+            <ul>
+                <li><a href="index.html" class="current" aria-current="page">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="#">Discover</a></li>
+                <li><a href="#">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <!-- Photo source: https://www.pexels.com/photo/18870790/ (free to use) -->
+            <img src="images/hero-antananarivo.jpg" alt="Colorful homes on the hills of Antananarivo, Madagascar" width="1200" height="675">
+            <div class="hero-content">
+                <h1>Welcome to Tana Commerce</h1>
+                <p>Connecting local businesses and building a stronger Antananarivo.</p>
+                <a class="cta-button" href="#">Join the Chamber</a>
+            </div>
+        </section>
+
+        <div class="home-grid">
+            <section class="events">
+                <h2>Current Events</h2>
+
+                <article class="event-card">
+                    <p class="event-date">December 3, 2026</p>
+                    <h3>Monthly Business Breakfast</h3>
+                    <p>Meet other local business owners, share ideas, and start your day with new connections.</p>
+                    <p class="event-place">Hotel Carlton, Antananarivo &middot; 8:00 AM</p>
+                </article>
+
+                <article class="event-card">
+                    <p class="event-date">December 10, 2026</p>
+                    <h3>Small Business Marketing Workshop</h3>
+                    <p>Learn simple ways to promote your business online and reach more customers in Madagascar.</p>
+                    <p class="event-place">Tana Commerce Office &middot; 2:00 PM</p>
+                </article>
+
+                <article class="event-card">
+                    <p class="event-date">December 18, 2026</p>
+                    <h3>Holiday Networking Evening</h3>
+                    <p>Celebrate the end of the year with chamber members, partners, and local entrepreneurs.</p>
+                    <p class="event-place">Lake Anosy Garden &middot; 6:00 PM</p>
+                </article>
+            </section>
+
+            <section class="weather">
+                <h2>Weather in Antananarivo</h2>
+
+                <div id="current-weather" class="current-weather">
+                    <p>Loading current weather...</p>
+                </div>
+
+                <h3>3-Day Forecast</h3>
+                <div id="forecast" class="forecast"></div>
+            </section>
+        </div>
+
+        <section class="spotlights">
+            <h2>Member Spotlights</h2>
+            <p class="section-intro">Meet some of the gold and silver businesses that make our chamber strong.</p>
+            <div id="spotlight-container" class="spotlight-container">
+                <p>Loading member spotlights...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <h2>Tana Commerce</h2>
+                <p>10 Rue De La Paix<br>
+                Tana, Madagascar 999<br>
+                info@tanacommerce.org<br>
+                (223) 555-2300</p>
+            </div>
+
+            <div class="footer-middle social">
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener"><img src="images/youtube.png" alt="YouTube" width="40" height="40"></a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener"><img src="images/instagram.png" alt="Instagram" width="40" height="40"></a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><img src="images/linkedin.png" alt="LinkedIn" width="40" height="40"></a>
+            </div>
+
+            <div class="footer-right">
+                <p>WDD 231<br>
+                Fy Razafimanantsoa<br>
+                &copy; <span id="current-year"></span> Tana Commerce<br>
+                Last Modification: <span id="last-modified"></span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
