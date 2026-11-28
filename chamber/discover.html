@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Antananarivo with Tana Commerce: eight places of interest, from the royal Rova and Lake Anosy to local markets, gardens, and historic landmarks.">
+    <meta name="author" content="Fy Razafimanantsoa">
+    <meta property="og:title" content="Discover Antananarivo | Tana Commerce">
+    <meta property="og:description" content="Explore eight places of interest in Antananarivo, Madagascar: royal hills, markets, gardens, and landmarks chosen by the Tana Commerce chamber.">
+    <meta property="og:image" content="https://fyrazafimanantsoa.github.io/wdd231/chamber/images/hero-antananarivo.jpg">
+    <meta property="og:url" content="https://fyrazafimanantsoa.github.io/wdd231/chamber/discover.html">
+    <title>Discover Antananarivo | Tana Commerce</title>
+    <link rel="icon" href="images/tanacommerce.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/script.js" defer></script>
+    <script src="scripts/discover.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/tana_commerce.png" alt="Tana Commerce Logo" width="40" height="40">
+            <span class="site-name">Tana Commerce</span>
+        </div>
+
+        <button id="nav-button" class="menu-icon" aria-label="Menu">☰</button>
+
+        <nav id="nav-bar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="discover.html" class="current" aria-current="page">Discover</a></li>
+                <li><a href="join.html">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Discover Antananarivo</h1>
+
+        <p id="visit-message" class="visit-message"></p>
+
+        <p class="discover-intro">Antananarivo, known locally as Tana, is the capital and largest city of Madagascar. It is built on a group of hills in the central highlands, about 1,280 metres above sea level, in the Analamanga region. The city is the administrative, financial, and commercial centre of the country, and it is where most national companies, banks, ministries, and universities are based.</p>
+
+        <section class="area-facts" aria-labelledby="facts-title">
+            <h2 id="facts-title">Antananarivo at a Glance</h2>
+            <p>The figures below come from the 2018 national census and from regional planning reports. They give members and visitors a quick picture of the market the city represents.</p>
+
+            <dl class="facts-list">
+                <div>
+                    <dt>Population, city</dt>
+                    <dd>About 1.27 million (2018 census)</dd>
+                </div>
+                <div>
+                    <dt>Population, greater urban area</dt>
+                    <dd>About 3.3 million people</dd>
+                </div>
+                <div>
+                    <dt>Land area</dt>
+                    <dd>About 88 km&sup2;</dd>
+                </div>
+                <div>
+                    <dt>Elevation</dt>
+                    <dd>About 1,280 m above sea level</dd>
+                </div>
+                <div>
+                    <dt>Region</dt>
+                    <dd>Analamanga</dd>
+                </div>
+                <div>
+                    <dt>Official languages</dt>
+                    <dd>Malagasy and French</dd>
+                </div>
+                <div>
+                    <dt>Main sectors</dt>
+                    <dd>Textiles and apparel, agribusiness, trade, banking and services, construction, and tourism</dd>
+                </div>
+                <div>
+                    <dt>Share of the national economy</dt>
+                    <dd>About 43% of the country's GDP comes from the Analamanga region (INSTAT, 2014)</dd>
+                </div>
+            </dl>
+
+            <p>Because the city concentrates the country's administration, banking, higher education, and transport links in one place, companies based in Tana can reach partners across the island and around the Indian Ocean. The chamber helps new members find their place in that market.</p>
+        </section>
+
+        <div id="discover-grid" class="discover-grid"></div>
+
+        <p class="photo-credit">Photos from Wikimedia Commons contributors (CC BY, CC BY-SA, and CC0). See the <a href="https://commons.wikimedia.org/wiki/Category:Antananarivo" target="_blank" rel="noopener">Antananarivo category</a> for each file's author and license.</p>
+
+        <dialog id="place-dialog" class="place-dialog" aria-labelledby="place-dialog-title">
+            <h2 id="place-dialog-title">Place Details</h2>
+            <p id="place-dialog-detail"></p>
+            <button class="close-button" data-close>Close</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <h2>Tana Commerce</h2>
+                <p>10 Rue De La Paix<br>
+                Tana, Madagascar 999<br>
+                info@tanacommerce.org<br>
+                (223) 555-2300</p>
+            </div>
+
+            <div class="footer-middle social">
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener"><img src="images/youtube.png" alt="YouTube" width="40" height="40"></a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener"><img src="images/instagram.png" alt="Instagram" width="40" height="40"></a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><img src="images/linkedin.png" alt="LinkedIn" width="40" height="40"></a>
+            </div>
+
+            <div class="footer-right">
+                <p>WDD 231<br>
+                Fy Razafimanantsoa<br>
+                &copy; <span id="current-year"></span> Tana Commerce<br>
+                Last Modification: <span id="last-modified"></span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

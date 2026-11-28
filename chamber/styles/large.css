@@ -178,3 +178,68 @@
         margin: 0 auto;
     }
 }
+
+/* Discover page - medium view */
+
+@media screen and (min-width: 641px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "place1 place2"
+            "place3 place4"
+            "place5 place6"
+            "place7 place8";
+        grid-auto-rows: 1fr;
+    }
+
+    .discover-card {
+        grid-template-columns: 1fr 1.6fr;
+        grid-template-areas:
+            "name name"
+            "photo photo"
+            "address text"
+            "button button";
+        grid-template-rows: auto auto 1fr auto;
+    }
+
+    .card-photo img {
+        transition: transform 0.4s ease, filter 0.4s ease;
+    }
+
+    .facts-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .discover-card:hover .card-photo img,
+    .card-photo img:hover {
+        transform: scale(1.06);
+        filter: brightness(0.85) saturate(1.15);
+    }
+}
+
+/* Discover page - large view */
+
+@media screen and (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "place1 place2 place3 place4"
+            "place5 place6 place7 place8";
+        grid-auto-rows: 1fr;
+    }
+
+    .discover-card {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "name"
+            "photo"
+            "address"
+            "text"
+            "button";
+        grid-template-rows: auto auto auto 1fr auto;
+    }
+
+    .card-photo img {
+        height: auto;
+    }
+}
