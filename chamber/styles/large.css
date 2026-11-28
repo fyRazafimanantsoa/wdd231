@@ -163,4 +163,18 @@
     .spotlight-container {
         grid-template-columns: repeat(3, 1fr);
     }
+
+    .join-layout {
+        grid-template-columns: 1.2fr 1fr;
+        align-items: start;
+    }
+
+    .membership-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .thankyou-card {
+        max-width: 700px;
+        margin: 0 auto;
+    }
 }

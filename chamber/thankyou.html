@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thank you for applying to join Tana Commerce. Review the information you submitted for your chamber membership.">
+    <meta name="author" content="Fy Razafimanantsoa">
+    <meta property="og:title" content="Tana Commerce | Thank You">
+    <meta property="og:description" content="Thank you for applying to join Tana Commerce. Review the information you submitted for your chamber membership.">
+    <meta property="og:image" content="https://fyrazafimanantsoa.github.io/wdd231/chamber/images/hero-antananarivo.jpg">
+    <meta property="og:url" content="https://fyrazafimanantsoa.github.io/wdd231/chamber/thankyou.html">
+    <title>Tana Commerce | Thank You for Joining</title>
+    <link rel="icon" href="images/tanacommerce.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/script.js" defer></script>
+    <script src="scripts/thankyou.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/tana_commerce.png" alt="Tana Commerce Logo" width="40" height="40">
+            <span class="site-name">Tana Commerce</span>
+        </div>
+
+        <button id="nav-button" class="menu-icon" aria-label="Menu">☰</button>
+
+        <nav id="nav-bar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="#">Discover</a></li>
+                <li><a href="join.html" class="current" aria-current="page">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Thank You for Joining</h1>
+
+        <section class="thankyou-card">
+            <h2>Application Received</h2>
+            <p>Thank you for applying to Tana Commerce. Our team will review your application and contact you soon.</p>
+
+            <dl class="applicant-info">
+                <dt>First Name</dt>
+                <dd id="first-name"></dd>
+
+                <dt>Last Name</dt>
+                <dd id="last-name"></dd>
+
+                <dt>Email Address</dt>
+                <dd id="email"></dd>
+
+                <dt>Mobile Phone Number</dt>
+                <dd id="phone"></dd>
+
+                <dt>Business or Organization Name</dt>
+                <dd id="organization"></dd>
+
+                <dt>Application Date</dt>
+                <dd id="timestamp"></dd>
+            </dl>
+
+            <a class="cta-button" href="index.html">Return Home</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <h2>Tana Commerce</h2>
+                <p>10 Rue De La Paix<br>
+                Tana, Madagascar 999<br>
+                info@tanacommerce.org<br>
+                (223) 555-2300</p>
+            </div>
+
+            <div class="footer-middle social">
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener"><img src="images/youtube.png" alt="YouTube" width="40" height="40"></a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener"><img src="images/instagram.png" alt="Instagram" width="40" height="40"></a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><img src="images/linkedin.png" alt="LinkedIn" width="40" height="40"></a>
+            </div>
+
+            <div class="footer-right">
+                <p>WDD 231<br>
+                Fy Razafimanantsoa<br>
+                &copy; <span id="current-year"></span> Tana Commerce<br>
+                Last Modification: <span id="last-modified"></span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
