@@ -1,0 +1,88 @@
+@media screen and (min-width: 768px) {
+
+    header {
+        flex-wrap: nowrap;
+        padding: 1rem 2rem;
+    }
+
+    .menu-icon {
+        display: none;
+    }
+
+    #nav-bar {
+        display: flex;
+        width: auto;
+        align-items: center;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        gap: 0.5rem;
+        padding-top: 0;
+    }
+
+    nav li {
+        padding: 0;
+    }
+
+    nav a {
+        padding: 0.5rem 0.9rem;
+    }
+
+    nav a:hover {
+        background-color: var(--color-secondary);
+    }
+
+    nav a.current {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+    }
+
+    main {
+        padding: 1.5rem 2rem 2rem;
+    }
+
+    .hero img {
+        aspect-ratio: 16 / 9;
+    }
+
+    .hero-content h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .card img {
+        transition: transform 0.4s ease;
+    }
+
+    .card:hover img {
+        transform: scale(1.06);
+    }
+
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .footer-middle {
+        text-align: center;
+    }
+
+    .footer-right {
+        text-align: right;
+    }
+}
