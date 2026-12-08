@@ -51,7 +51,6 @@
     padding: var(--space-sm) var(--space-md);
     font-weight: 700;
     background-color: var(--color-background);
-    border-left: 4px solid var(--color-secondary);
     border-radius: 4px;
 }
 
@@ -205,7 +204,6 @@
     padding: var(--space-sm) var(--space-md);
     font-weight: 700;
     background-color: var(--color-background);
-    border-left: 4px solid var(--color-secondary);
     border-radius: 4px;
 }
 
@@ -420,7 +418,6 @@
 .info-panel {
     padding: var(--space-lg);
     background-color: var(--color-background);
-    border-left: 5px solid var(--color-secondary);
     border-radius: 4px;
 }
 
@@ -444,7 +441,6 @@
     padding: var(--space-lg);
     margin-bottom: var(--space-lg);
     background-color: var(--color-background);
-    border-left: 5px solid var(--color-secondary);
     border-radius: 4px;
 }
 
