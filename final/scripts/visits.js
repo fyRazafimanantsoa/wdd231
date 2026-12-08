@@ -9,12 +9,12 @@ export function displayVisitMessage(element) {
   let message = '';
 
   if (storedVisit === null) {
-    message = 'Welcome to Otelly! Let us plan your first journey in Madagascar.';
+    message = 'Welcome to Otelly. Have a look at the hotels and activities, then send us your dates.';
   } else {
     const days = countDays(Number(storedVisit), today);
 
     if (days < 1) {
-      message = 'Welcome back! Your next adventure is one click away.';
+      message = 'Welcome back. Your saved list is still on this device.';
     } else if (days === 1) {
       message = 'Welcome back! It has been 1 day since your last visit.';
     } else {

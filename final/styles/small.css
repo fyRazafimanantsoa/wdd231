@@ -4,9 +4,14 @@
   --color-background: #FFFFFF;
   --color-text: #0B3C5D;
   --color-light: #F6F1E7;
-  --color-overlay: rgba(11, 60, 93, 0.65);
+  --color-overlay: rgba(11, 60, 93, 0.72);
   --font-family-heading: 'Playfair Display', Georgia, serif;
   --font-family-primary: 'Lato', Arial, sans-serif;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
 }
 
 * {
@@ -53,8 +58,8 @@ header {
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.5rem 1rem;
-    padding: 1rem;
+    gap: var(--space-xs) var(--space-md);
+    padding: var(--space-md);
     color: var(--color-background);
     background-color: var(--color-primary);
 }
@@ -62,7 +67,7 @@ header {
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: var(--space-xs);
     text-decoration: none;
     color: var(--color-background);
 }
@@ -116,16 +121,16 @@ header {
 
 nav ul {
     list-style: none;
-    padding-top: 0.5rem;
+    padding-top: var(--space-xs);
 }
 
 nav li {
-    padding: 0.25rem 0;
+    padding: var(--space-xs) 0;
 }
 
 nav a {
     display: block;
-    padding: 0.6rem;
+    padding: var(--space-sm);
     font-weight: 700;
     text-align: center;
     text-decoration: none;
@@ -145,12 +150,12 @@ nav a.current {
 main {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 1rem;
+    padding: var(--space-md);
 }
 
 .button {
     display: inline-block;
-    padding: 0.7rem 1.4rem;
+    padding: var(--space-sm) var(--space-lg);
     font-family: var(--font-family-primary);
     font-size: 1rem;
     font-weight: 700;
@@ -181,8 +186,8 @@ main {
 }
 
 footer {
-    padding: 2rem 1rem;
-    margin-top: 2rem;
+    padding: var(--space-xl) var(--space-md);
+    margin-top: var(--space-xl);
     color: var(--color-background);
     background-color: var(--color-primary);
 }
@@ -190,14 +195,14 @@ footer {
 .footer-content {
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: var(--space-lg);
     max-width: 1200px;
     margin: 0 auto;
     text-align: center;
 }
 
 .footer-content h2 {
-    margin-bottom: 0.5rem;
+    margin-bottom: var(--space-xs);
     font-size: 1.2rem;
     color: var(--color-background);
 }
@@ -222,8 +227,8 @@ footer {
 
 .footer-bottom {
     max-width: 1200px;
-    margin: 1.5rem auto 0;
-    padding-top: 1rem;
+    margin: var(--space-lg) auto 0;
+    padding-top: var(--space-md);
     font-size: 0.9rem;
     text-align: center;
     border-top: 1px solid rgba(246, 241, 231, 0.35);

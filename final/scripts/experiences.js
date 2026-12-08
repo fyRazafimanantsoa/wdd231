@@ -48,10 +48,10 @@ function formatMeta(item) {
   const price = `€${item.price}`;
 
   if (item.type === 'hotel') {
-    return `${price} per night · rated ${item.rating} out of 5`;
+    return `${price} per night, rated ${item.rating} out of 5`;
   }
 
-  return `${price} per person · ${item.duration}`;
+  return `${price} per person, ${item.duration}`;
 }
 
 function formatType(item) {
@@ -107,7 +107,7 @@ function updateSummary(showing) {
   const ofTotal = showing.length === state.items.length ? `all ${state.items.length}` : `${showing.length} of ${state.items.length}`;
   const savedPart = savedCount === 0 ? 'nothing saved yet' : `${savedCount} saved`;
 
-  summary.textContent = `Showing ${ofTotal} experiences · ${savedPart}`;
+  summary.textContent = `Showing ${ofTotal} experiences, ${savedPart}`;
 }
 
 function render() {
@@ -147,7 +147,7 @@ function openDialog(id) {
   image.height = item.height;
 
   document.querySelector('#dialog-title').textContent = item.name;
-  document.querySelector('#dialog-meta').textContent = `${formatType(item)} in ${item.destination} · ${formatMeta(item)}`;
+  document.querySelector('#dialog-meta').textContent = `${formatType(item)} in ${item.destination}, ${formatMeta(item)}`;
   document.querySelector('#dialog-detail').textContent = item.detail;
 
   state.lastFocusedId = id;
