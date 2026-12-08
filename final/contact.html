@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tell Otelly your dates, destination and number of travellers. We reply within two working days with an itinerary and a price for your trip in Madagascar.">
+    <meta name="author" content="Fy Razafimanantsoa">
+    <meta property="og:title" content="Contact Otelly | Plan your trip in Madagascar">
+    <meta property="og:description" content="Send your dates and the places you would like to see. A member of the Otelly team answers every request personally.">
+    <meta property="og:image" content="https://fyrazafimanantsoa.github.io/wdd231/final/images/hero-antananarivo.jpg">
+    <meta property="og:url" content="https://fyrazafimanantsoa.github.io/wdd231/final/contact.html">
+    <title>Contact Otelly | Plan your trip in Madagascar</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/pages.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/contact.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true">O</span>
+            <span class="site-name">Otelly
+                <small class="site-tagline">Madagascar travel</small>
+            </span>
+        </a>
+
+        <button id="nav-button" class="menu-icon" aria-label="Menu" aria-expanded="false" aria-controls="nav-bar">&#9776;</button>
+
+        <nav id="nav-bar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="experiences.html">Experiences</a></li>
+                <li><a href="contact.html" class="current" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Plan your trip</h1>
+        <p class="section-intro">Tell us your dates, the places you would like to see, and the pace you enjoy. A member of our team answers within two working days.</p>
+
+        <div class="contact-layout">
+            <form class="contact-form" method="get" action="form-action.html">
+                <label for="full-name">Full name</label>
+                <input id="full-name" name="name" type="text" autocomplete="name" required>
+
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+
+                <label for="phone">Phone number (optional)</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel">
+
+                <label for="destination">Destination</label>
+                <select id="destination" name="destination" required>
+                    <option value="">Choose a destination</option>
+                    <option value="Antananarivo">Antananarivo</option>
+                    <option value="Nosy Be">Nosy Be</option>
+                    <option value="Morondava">Morondava</option>
+                    <option value="Antananarivo and Nosy Be">Antananarivo and Nosy Be</option>
+                    <option value="Morondava and Nosy Be">Morondava and Nosy Be</option>
+                    <option value="Not sure yet">Not sure yet</option>
+                </select>
+
+                <label for="start-date">Preferred start date</label>
+                <input id="start-date" name="date" type="date" required>
+
+                <label for="travellers">Number of travellers</label>
+                <input id="travellers" name="travellers" type="number" min="1" max="20" value="2" required>
+
+                <label for="message">What would you like to see?</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button class="button" type="submit">Send my request</button>
+            </form>
+
+            <aside class="contact-aside">
+                <div class="info-panel">
+                    <h2>Write to us</h2>
+                    <p>hello@otelly.mg<br>
+                    +261 34 12 345 67</p>
+                    <p>Monday to Friday, 8:00 to 17:00<br>
+                    Saturday, 9:00 to 12:00</p>
+                </div>
+
+                <div class="info-panel">
+                    <h2>Visit the agency</h2>
+                    <p>Lot II M 12 Antsakaviro<br>
+                    Antananarivo 101<br>
+                    Madagascar</p>
+                </div>
+
+                <div class="info-panel">
+                    <h2>Your destination</h2>
+                    <p>Where you go changes what we suggest, from the highlands to the coast.</p>
+                    <p id="destination-note" class="destination-note">Choose a destination to read a note about it.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Otelly</h2>
+                <p>Travel agency in Madagascar. Journeys from the highlands of Antananarivo to the beaches of Nosy Be and the baobabs of Morondava.</p>
+            </div>
+
+            <div class="footer-links">
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="experiences.html">Experiences</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="attributions.html">Attributions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h2>Contact</h2>
+                <p>Lot II M 12 Antsakaviro<br>
+                Antananarivo 101, Madagascar<br>
+                +261 34 12 345 67<br>
+                hello@otelly.mg</p>
+            </div>
+        </div>
+
+        <p class="footer-bottom">&copy; <span id="current-year"></span> Otelly | WDD 231 final project | <a href="attributions.html">Attributions</a> | Last modified: <span id="last-modified"></span></p>
+    </footer>
+</body>
+</html>

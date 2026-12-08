@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hotels and activities in Antananarivo, Nosy Be and Morondava. Filter by destination, save your favourites, and read the details before you plan your trip with Otelly.">
+    <meta name="author" content="Fy Razafimanantsoa">
+    <meta property="og:title" content="Hotels and Activities in Madagascar | Otelly">
+    <meta property="og:description" content="Sixteen addresses and experiences across Antananarivo, Nosy Be and Morondava, visited by the Otelly team.">
+    <meta property="og:image" content="https://fyrazafimanantsoa.github.io/wdd231/final/images/hero-antananarivo.jpg">
+    <meta property="og:url" content="https://fyrazafimanantsoa.github.io/wdd231/final/experiences.html">
+    <title>Hotels and Activities in Madagascar | Otelly</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/pages.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/experiences.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true">O</span>
+            <span class="site-name">Otelly
+                <small class="site-tagline">Madagascar travel</small>
+            </span>
+        </a>
+
+        <button id="nav-button" class="menu-icon" aria-label="Menu" aria-expanded="false" aria-controls="nav-bar">&#9776;</button>
+
+        <nav id="nav-bar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="experiences.html" class="current" aria-current="page">Experiences</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Hotels and activities</h1>
+        <p class="section-intro">Eight hotels and eight activities, all visited by our team. Save the ones you like: your list stays on this device when you come back.</p>
+
+        <h2 id="results-heading">All experiences</h2>
+
+        <div class="filters" role="group" aria-label="Filter by type">
+            <button class="filter-button active" type="button" data-type="all" aria-pressed="true">All</button>
+            <button class="filter-button" type="button" data-type="hotel" aria-pressed="false">Hotels</button>
+            <button class="filter-button" type="button" data-type="activity" aria-pressed="false">Activities</button>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter by destination">
+            <button class="filter-button active" type="button" data-destination="all" aria-pressed="true">Everywhere</button>
+            <button class="filter-button" type="button" data-destination="Antananarivo" aria-pressed="false">Antananarivo</button>
+            <button class="filter-button" type="button" data-destination="Nosy Be" aria-pressed="false">Nosy Be</button>
+            <button class="filter-button" type="button" data-destination="Morondava" aria-pressed="false">Morondava</button>
+        </div>
+
+        <div class="filters" role="group" aria-label="Saved items">
+            <button id="saved-toggle" class="filter-button" type="button" aria-pressed="false">Saved only</button>
+        </div>
+
+        <p id="summary" class="summary" role="status"></p>
+
+        <div id="cards-container" class="card-grid"></div>
+
+        <dialog id="item-dialog" class="item-dialog" aria-labelledby="dialog-title">
+            <img id="dialog-image" src="images/hero-antananarivo.jpg" alt="" width="400" height="300">
+            <div class="dialog-content">
+                <h2 id="dialog-title"></h2>
+                <p id="dialog-meta" class="dialog-meta"></p>
+                <p id="dialog-detail"></p>
+                <button id="dialog-close" class="close-button" type="button">Close</button>
+            </div>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Otelly</h2>
+                <p>Travel agency in Madagascar. Journeys from the highlands of Antananarivo to the beaches of Nosy Be and the baobabs of Morondava.</p>
+            </div>
+
+            <div class="footer-links">
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="experiences.html">Experiences</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="attributions.html">Attributions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h2>Contact</h2>
+                <p>Lot II M 12 Antsakaviro<br>
+                Antananarivo 101, Madagascar<br>
+                +261 34 12 345 67<br>
+                hello@otelly.mg</p>
+            </div>
+        </div>
+
+        <p class="footer-bottom">&copy; <span id="current-year"></span> Otelly | WDD 231 final project | <a href="attributions.html">Attributions</a> | Last modified: <span id="last-modified"></span></p>
+    </footer>
+</body>
+</html>

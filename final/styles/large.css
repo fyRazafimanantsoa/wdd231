@@ -10,14 +10,12 @@
     }
 
     #nav-bar {
-        display: flex;
+        display: block;
         width: auto;
-        align-items: center;
     }
 
     nav ul {
         display: flex;
-        flex-direction: row;
         gap: 0.5rem;
         padding-top: 0;
     }
@@ -28,10 +26,6 @@
 
     nav a {
         padding: 0.5rem 0.9rem;
-    }
-
-    nav a:hover {
-        background-color: var(--color-secondary);
     }
 
     nav a.current {
@@ -55,20 +49,19 @@
         font-size: 1.1rem;
     }
 
-    .cards-grid {
+    .feature-grid,
+    .destination-grid,
+    .steps {
         grid-template-columns: repeat(3, 1fr);
     }
 
-    .feature-grid {
-        grid-template-columns: repeat(3, 1fr);
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .card img {
-        transition: transform 0.4s ease;
-    }
-
-    .card:hover img {
-        transform: scale(1.06);
+    .contact-layout {
+        grid-template-columns: 1.4fr 1fr;
+        align-items: start;
     }
 
     .footer-content {
@@ -78,11 +71,28 @@
         text-align: left;
     }
 
-    .footer-middle {
+    .footer-brand,
+    .footer-links,
+    .footer-contact {
+        flex: 1;
+    }
+
+    .footer-links {
         text-align: center;
     }
 
-    .footer-right {
+    .footer-contact {
         text-align: right;
+    }
+
+    .summary-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1025px) {
+
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
     }
 }

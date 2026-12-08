@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confirmation of the trip request you sent to Otelly, with the details you entered and the next steps of your journey in Madagascar.">
+    <meta name="author" content="Fy Razafimanantsoa">
+    <meta property="og:title" content="Request received | Otelly">
+    <meta property="og:description" content="Thank you for your trip request. The Otelly team replies within two working days.">
+    <meta property="og:image" content="https://fyrazafimanantsoa.github.io/wdd231/final/images/hero-antananarivo.jpg">
+    <meta property="og:url" content="https://fyrazafimanantsoa.github.io/wdd231/final/form-action.html">
+    <title>Request received | Otelly</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/pages.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/form-action.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true">O</span>
+            <span class="site-name">Otelly
+                <small class="site-tagline">Madagascar travel</small>
+            </span>
+        </a>
+
+        <button id="nav-button" class="menu-icon" aria-label="Menu" aria-expanded="false" aria-controls="nav-bar">&#9776;</button>
+
+        <nav id="nav-bar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="experiences.html">Experiences</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Thank you, your request is on its way</h1>
+        <p class="section-intro">We have received your message. A member of the Otelly team reads every request and replies within two working days.</p>
+
+        <section class="summary-card" aria-labelledby="summary-heading">
+            <h2 id="summary-heading">What you sent us</h2>
+            <p id="summary-intro">Here are the details you entered.</p>
+
+            <dl class="summary-list">
+                <div>
+                    <dt>Name</dt>
+                    <dd id="out-name">Not provided</dd>
+                </div>
+                <div>
+                    <dt>Email</dt>
+                    <dd id="out-email">Not provided</dd>
+                </div>
+                <div>
+                    <dt>Phone</dt>
+                    <dd id="out-phone">Not provided</dd>
+                </div>
+                <div>
+                    <dt>Destination</dt>
+                    <dd id="out-destination">Not provided</dd>
+                </div>
+                <div>
+                    <dt>Start date</dt>
+                    <dd id="out-date">Not provided</dd>
+                </div>
+                <div>
+                    <dt>Travellers</dt>
+                    <dd id="out-travellers">Not provided</dd>
+                </div>
+                <div>
+                    <dt>Your message</dt>
+                    <dd id="out-message">Not provided</dd>
+                </div>
+            </dl>
+
+            <p><a class="button" href="experiences.html">Keep exploring</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Otelly</h2>
+                <p>Travel agency in Madagascar. Journeys from the highlands of Antananarivo to the beaches of Nosy Be and the baobabs of Morondava.</p>
+            </div>
+
+            <div class="footer-links">
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="experiences.html">Experiences</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="attributions.html">Attributions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h2>Contact</h2>
+                <p>Lot II M 12 Antsakaviro<br>
+                Antananarivo 101, Madagascar<br>
+                +261 34 12 345 67<br>
+                hello@otelly.mg</p>
+            </div>
+        </div>
+
+        <p class="footer-bottom">&copy; <span id="current-year"></span> Otelly | WDD 231 final project | <a href="attributions.html">Attributions</a> | Last modified: <span id="last-modified"></span></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,481 @@
+/* Shared page components: hero, sections, cards, dialog, forms */
+
+.hero {
+    position: relative;
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.hero img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    color: var(--color-background);
+    background-color: var(--color-overlay);
+}
+
+.hero-content h1 {
+    font-size: 1.8rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.hero .button.secondary {
+    color: var(--color-background);
+    border-color: var(--color-background);
+}
+
+.hero .button.secondary:hover {
+    color: var(--color-primary);
+    background-color: var(--color-background);
+}
+
+.visit-message {
+    margin-bottom: 1.5rem;
+    padding: 0.9rem 1rem;
+    font-weight: 700;
+    background-color: var(--color-background);
+    border-left: 4px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+.section {
+    margin-bottom: 2.5rem;
+}
+
+.section h2 {
+    margin-bottom: 0.75rem;
+    font-size: 1.7rem;
+}
+
+.section-intro {
+    max-width: 70ch;
+    margin-bottom: 1.5rem;
+}
+
+.feature-grid,
+.destination-grid,
+.card-grid,
+.steps {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.feature {
+    padding: 1.25rem;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+.feature h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+}
+
+.step-number {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    font-family: var(--font-family-primary);
+    font-size: 1rem;
+    color: var(--color-background);
+    background-color: var(--color-secondary);
+    border-radius: 50%;
+}
+
+.step {
+    padding: 1.25rem;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+.step h3 {
+    margin-bottom: 0.4rem;
+    font-size: 1.15rem;
+}
+
+.destination {
+    overflow: hidden;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-secondary);
+    border-radius: 5px;
+}
+
+.destination img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.destination-text {
+    padding: 1rem;
+}
+
+.destination h3 {
+    margin-bottom: 0.4rem;
+    font-size: 1.25rem;
+}
+
+.destination p {
+    margin-bottom: 0.75rem;
+    font-size: 0.95rem;
+}
+
+.cta-band {
+    margin-bottom: 1rem;
+    padding: 1.75rem 1.25rem;
+    text-align: center;
+    color: var(--color-background);
+    background-color: var(--color-primary);
+    border-radius: 6px;
+}
+
+.cta-band h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.cta-band p {
+    margin-bottom: 1.25rem;
+    color: var(--color-light);
+}
+
+/* Filters and summary */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.filter-button,
+.favourite-button {
+    font-family: var(--font-family-primary);
+    cursor: pointer;
+}
+
+.filter-button {
+    padding: 0.5rem 1.1rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    background-color: var(--color-background);
+    border: 2px solid var(--color-secondary);
+    border-radius: 999px;
+}
+
+.filter-button:hover {
+    background-color: var(--color-light);
+}
+
+.filter-button.active {
+    color: var(--color-background);
+    background-color: var(--color-secondary);
+}
+
+.summary {
+    margin-bottom: 1.5rem;
+    padding: 0.75rem 1rem;
+    font-weight: 700;
+    background-color: var(--color-background);
+    border-left: 4px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+/* Experience cards */
+
+.card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-secondary);
+    border-radius: 5px;
+}
+
+.card-image {
+    position: relative;
+}
+
+.card-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.card-type {
+    position: absolute;
+    bottom: 0.6rem;
+    left: 0.6rem;
+    padding: 0.15rem 0.6rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-background);
+    background-color: var(--color-primary);
+    border-radius: 999px;
+}
+
+.favourite-button {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    font-size: 1.2rem;
+    line-height: 1;
+    color: var(--color-primary);
+    background-color: var(--color-background);
+    border: 2px solid var(--color-primary);
+    border-radius: 50%;
+}
+
+.favourite-button:hover {
+    color: var(--color-background);
+    background-color: var(--color-primary);
+}
+
+.card.saved .favourite-button {
+    color: var(--color-background);
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 0.4rem;
+    padding: 1rem;
+}
+
+.card-body h3 {
+    font-size: 1.25rem;
+}
+
+.card-destination {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+}
+
+.card-meta {
+    font-weight: 700;
+}
+
+.card-body p {
+    font-size: 0.95rem;
+}
+
+.card-actions {
+    margin-top: auto;
+    padding-top: 0.5rem;
+}
+
+.card-actions .button {
+    padding: 0.55rem 1.1rem;
+    font-size: 0.9rem;
+}
+
+.error {
+    padding: 1rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--color-background);
+    background-color: var(--color-primary);
+    border-radius: 4px;
+}
+
+/* Dialog */
+
+.item-dialog {
+    width: 92%;
+    max-width: 560px;
+    max-height: 90vh;
+    margin: auto;
+    padding: 0;
+    overflow: auto;
+    color: var(--color-text);
+    background-color: var(--color-background);
+    border: 2px solid var(--color-secondary);
+    border-radius: 5px;
+}
+
+.item-dialog::backdrop {
+    background-color: var(--color-overlay);
+}
+
+.item-dialog img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.dialog-content {
+    display: grid;
+    gap: 0.6rem;
+    padding: 1.25rem;
+}
+
+.dialog-content h2 {
+    font-size: 1.4rem;
+}
+
+.dialog-meta {
+    font-weight: 700;
+    color: var(--color-secondary);
+}
+
+.close-button {
+    justify-self: start;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.25rem;
+    font-family: var(--font-family-primary);
+    font-weight: 700;
+    color: var(--color-background);
+    background-color: var(--color-primary);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.close-button:hover {
+    background-color: var(--color-secondary);
+}
+
+/* Contact page */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+.contact-form {
+    display: grid;
+    gap: 0.4rem;
+}
+
+.contact-form label {
+    margin-top: 0.6rem;
+    font-weight: 700;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.7rem;
+    font-family: var(--font-family-primary);
+    font-size: 1rem;
+    color: var(--color-text);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form .button {
+    justify-self: start;
+    margin-top: 1rem;
+}
+
+.contact-aside {
+    display: grid;
+    gap: 1rem;
+    align-content: start;
+}
+
+.info-panel {
+    padding: 1.25rem;
+    background-color: var(--color-background);
+    border-left: 5px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+.info-panel h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.info-panel p {
+    margin-bottom: 0.5rem;
+}
+
+.destination-note {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    font-style: italic;
+}
+
+/* Form action page */
+
+.summary-card {
+    max-width: 700px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background-color: var(--color-background);
+    border-left: 5px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+.summary-card > p {
+    margin-bottom: 1rem;
+}
+
+.summary-list {
+    display: grid;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-list dt {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+}
+
+.summary-list dd {
+    font-weight: 700;
+    overflow-wrap: break-word;
+}
