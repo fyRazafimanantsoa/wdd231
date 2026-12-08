@@ -164,6 +164,16 @@
     color: var(--color-light);
 }
 
+.cta-band .button.secondary {
+    color: var(--color-background);
+    border-color: var(--color-background);
+}
+
+.cta-band .button.secondary:hover {
+    color: var(--color-primary);
+    background-color: var(--color-background);
+}
+
 .filters {
     display: flex;
     flex-wrap: wrap;
